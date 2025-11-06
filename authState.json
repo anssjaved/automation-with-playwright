@@ -1,0 +1,49 @@
+{
+  "cookies": [
+    {
+      "name": "access_token",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjAxYmRlZDVhLWMxZmYtNDNjMS1iNWRjLTEyODAzYjNmZTlkZiIsImVtYWlsIjoiYWRtaW5AZ2V0ZGFsLmNvbSIsInRlbmFudE5hbWUiOiJxYS1nZXRkYWwtMmEiLCJpYXQiOjE3NjI0MTkwMTksImV4cCI6MTc2MjQxOTMxOX0.w6tQ9QjqhRAyf6oiNSU1fyIvHs9x2a29fw3CUGEoTis",
+      "domain": "develop.api.getdal.sa",
+      "path": "/",
+      "expires": 1762419319.028442,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "refresh_token",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjAxYmRlZDVhLWMxZmYtNDNjMS1iNWRjLTEyODAzYjNmZTlkZiIsInRlbmFudE5hbWUiOiJxYS1nZXRkYWwtMmEiLCJpYXQiOjE3NjI0MTkwMTksImV4cCI6MTc2MjQyMjYxOX0.RIvbDaI9ByjbX8H-m-JbrFJXFLK4OrCwcmcrpnXGkKc",
+      "domain": "develop.api.getdal.sa",
+      "path": "/",
+      "expires": 1762422619.028531,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ph_phc_bKtODPxsEpciZYXleEsXRHJE1WgrrooPdA5NYUqzrgv_posthog",
+      "value": "%7B%22distinct_id%22%3A%2201bded5a-c1ff-43c1-b5dc-12803b3fe9df%22%2C%22%24sesid%22%3A%5Bnull%2C%22019a585c-f0f5-7cc8-ba9a-4119035bd771%22%2C1762419077365%5D%2C%22%24epp%22%3Atrue%7D",
+      "domain": ".getdal.sa",
+      "path": "/",
+      "expires": 1793955077,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://qa-getdal-2a.getdal.sa",
+      "localStorage": [
+        {
+          "name": "ph_phc_bKtODPxsEpciZYXleEsXRHJE1WgrrooPdA5NYUqzrgv_posthog",
+          "value": "{\"distinct_id\":\"01bded5a-c1ff-43c1-b5dc-12803b3fe9df\",\"$sesid\":[null,\"019a585c-f0f5-7cc8-ba9a-4119035bd771\",1762419077365],\"$epp\":true,\"$user_state\":\"identified\",\"$device_id\":\"019a585b-4ebc-72b9-bcf8-48cfe3244394\",\"$last_posthog_reset\":\"2025-11-06T08:50:19.036Z\",\"$stored_group_properties\":{\"tenant\":{\"name\":\"qa-getdal-2a\"}},\"$groups\":{\"tenant\":\"qa-getdal-2a\"},\"$user_id\":\"01bded5a-c1ff-43c1-b5dc-12803b3fe9df\",\"$stored_person_properties\":{\"role\":\"Super Admin\",\"email\":\"admin@getdal.com\"},\"$autocapture_disabled_server_side\":true,\"$heatmaps_enabled_server_side\":true,\"$web_vitals_enabled_server_side\":true,\"$web_vitals_allowed_metrics\":null,\"$exception_capture_enabled_server_side\":true,\"$error_tracking_suppression_rules\":[],\"$dead_clicks_enabled_server_side\":false,\"$active_feature_flags\":[],\"$enabled_feature_flags\":{\"matches-ai\":false},\"$feature_flag_payloads\":{},\"$feature_flag_details\":{\"matches-ai\":{\"key\":\"matches-ai\",\"enabled\":false,\"variant\":null,\"reason\":{\"code\":\"no_condition_match\",\"condition_index\":0,\"description\":\"No matching condition set\"},\"metadata\":{\"id\":92566,\"version\":3,\"description\":null,\"payload\":null}}},\"$feature_flag_request_id\":\"50bdad0a-6e32-41ff-9641-226c9bce42c2\",\"$initialization_time\":\"2025-11-06T08:51:16.221Z\",\"$configured_session_timeout_ms\":1800000,\"$client_session_props\":{\"sessionId\":\"019a585c-f0f5-7cc8-ba9a-4119035bd771\",\"props\":{\"r\":\"$direct\",\"u\":\"https://qa-getdal-2a.getdal.sa/\"}}}"
+        },
+        {
+          "name": "i18nextLng",
+          "value": "en"
+        }
+      ]
+    }
+  ]
+}
